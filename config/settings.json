@@ -1,0 +1,16 @@
+{
+  "build": "q8w7-b62525",
+  "stack": [
+    "php",
+    "javascript",
+    "java",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 553,
+  "rev": "xxrn-51c7"
+}
