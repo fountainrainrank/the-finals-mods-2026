@@ -1,0 +1,8 @@
+# q8w7-b62525
+.DS_Store
+coverage/
+.bundle/
+composer.lock
+*.log
+node_modules/
+# qjs8-562e
